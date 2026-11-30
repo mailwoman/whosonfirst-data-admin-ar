@@ -16,6 +16,12 @@
     "lbl:bbox":"-65.8855,-27.97482,-65.8455,-27.93482",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695197807971: \"d0ada747-675a-49d8-b41b-1c911f5c96a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -62,6 +68,7 @@
     "wof:concordances":{
         "gn:id":3845490,
         "gp:id":468928,
+        "ovtr:id":"d0ada747-675a-49d8-b41b-1c911f5c96a5",
         "qs_pg:id":96639,
         "wd:id":"Q1774269",
         "wk:page":"Los Varela"
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":890429385,
-    "wof:lastmodified":1566588361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Varela",
     "wof:parent_id":1108718141,
     "wof:placetype":"locality",

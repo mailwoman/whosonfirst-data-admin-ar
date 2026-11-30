@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.80333,-23.22,-65.76333,-23.18",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690535795095: \"3f34492c-04b3-429b-842a-1fc8435e79c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3867013
+        "gn:id":3867013,
+        "ovtr:id":"3f34492c-04b3-429b-842a-1fc8435e79c8"
     },
     "wof:country":"AR",
     "wof:geomhash":"1e4986186d0d52803cf24d0b9deced10",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225840337,
-    "wof:lastmodified":1566588565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abra Laite",
     "wof:parent_id":421185367,
     "wof:placetype":"locality",

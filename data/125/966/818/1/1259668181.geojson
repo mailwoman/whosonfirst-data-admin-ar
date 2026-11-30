@@ -27,6 +27,12 @@
     "lbl:bbox":"-60.21594,-24.23349,-60.17594,-24.19349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673850088848: \"4d4d8721-f0f5-48a0-9511-d97469b0f2f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3840716
+        "gn:id":3840716,
+        "ovtr:id":"4d4d8721-f0f5-48a0-9511-d97469b0f2f0"
     },
     "wof:country":"AR",
     "wof:geomhash":"d43905c24cbe3ed889aa04a72a23e5be",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259668181,
-    "wof:lastmodified":1566588477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posta Cambio a Zalazar",
     "wof:parent_id":1108718267,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-64.60333,-30.75333,-64.56333,-30.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714533321901: \"6874eac2-46b2-4827-888b-e7097f518ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3848415
+        "gn:id":3848415,
+        "ovtr:id":"6874eac2-46b2-4827-888b-e7097f518ea2"
     },
     "wof:country":"AR",
     "wof:geomhash":"765025cec13e7ff3e8bd23d5faefcb91",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343784693,
-    "wof:lastmodified":1566587626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Escobas",
     "wof:parent_id":421170503,
     "wof:placetype":"locality",

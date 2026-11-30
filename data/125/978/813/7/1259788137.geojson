@@ -28,6 +28,12 @@
     "lbl:bbox":"-64.58667,-31.38667,-64.54667,-31.34667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795782905019: \"675d5eed-e860-433c-9629-0ede50a32d00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3862223
+        "gn:id":3862223,
+        "ovtr:id":"675d5eed-e860-433c-9629-0ede50a32d00"
     },
     "wof:country":"AR",
     "wof:geomhash":"c47df2c3fbde0e911e4a79390615fac9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259788137,
-    "wof:lastmodified":1566588471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cavalango",
     "wof:parent_id":421170503,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.30104,-30.05498,-69.26104,-30.01498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077443396173: \"42b411d3-944d-43f6-a10b-44c71777aad8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3860890
+        "gn:id":3860890,
+        "ovtr:id":"42b411d3-944d-43f6-a10b-44c71777aad8"
     },
     "wof:country":"AR",
     "wof:geomhash":"498042a9b6e5ea62e22636cbc7cd6059",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276294957,
-    "wof:lastmodified":1566587785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colangueil",
     "wof:parent_id":421171511,
     "wof:placetype":"locality",

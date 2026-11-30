@@ -27,6 +27,12 @@
     "lbl:bbox":"-63.67572,-32.26745,-63.63572,-32.22745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025367677138: \"054a2631-0d99-46ab-8859-165320061ade\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3842084
+        "gn:id":3842084,
+        "ovtr:id":"054a2631-0d99-46ab-8859-165320061ade"
     },
     "wof:country":"AR",
     "wof:geomhash":"d00068943af8f9da9869c99cc31b74aa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293097837,
-    "wof:lastmodified":1566587703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampayasta Sur",
     "wof:parent_id":421171465,
     "wof:placetype":"locality",

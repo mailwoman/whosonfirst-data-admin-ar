@@ -27,6 +27,12 @@
     "lbl:bbox":"-61.57225,-39.01726,-61.53225,-38.97726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185891952491: \"64d00d1d-a3f9-46b8-9154-623c81f58716\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3864878
+        "gn:id":3864878,
+        "ovtr:id":"64d00d1d-a3f9-46b8-9154-623c81f58716"
     },
     "wof:country":"AR",
     "wof:geomhash":"2c50d224fa799b5207778e83cd95367c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343279627,
-    "wof:lastmodified":1566587644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balneario Pehuen-Co",
     "wof:parent_id":1108717903,
     "wof:placetype":"locality",

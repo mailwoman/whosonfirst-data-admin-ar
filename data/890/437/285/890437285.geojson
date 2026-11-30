@@ -16,6 +16,12 @@
     "lbl:bbox":"-64.28149,-27.81511,-64.24149,-27.77511",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890437285 name=Prov\u00edncia de Santiago del Estero language=oci privateuse=preferred: \"The Occitan row names the province of Santiago del Estero, not the city.\"",
+            "property":"name:oci_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -172,9 +178,6 @@
     ],
     "name:nor_x_preferred":[
         "Santiago del Estero"
-    ],
-    "name:oci_x_preferred":[
-        "Prov\u00edncia de Santiago del Estero"
     ],
     "name:oci_x_variant":[
         "Santiago del Estero"
@@ -399,7 +402,7 @@
         }
     ],
     "wof:id":890437285,
-    "wof:lastmodified":1690850778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santiago del Estero",
     "wof:parent_id":1108718475,
     "wof:placetype":"locality",

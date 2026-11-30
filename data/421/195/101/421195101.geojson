@@ -13,6 +13,13 @@
     "lbl:bbox":"-68.84837,-32.87273,-68.80837,-32.83273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12594578: \"Ciudad de Las Heras\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12594578"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":7.0,
@@ -230,7 +237,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3848354,
+        "gn:id":12594578,
         "gp:id":332498,
         "qs_pg:id":232812,
         "wd:id":"Q2707626",
@@ -252,7 +259,7 @@
         }
     ],
     "wof:id":421195101,
-    "wof:lastmodified":1690850580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Heras",
     "wof:parent_id":421170121,
     "wof:placetype":"locality",

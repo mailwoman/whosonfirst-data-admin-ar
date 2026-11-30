@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.14602,-33.34977,-69.10602,-33.30977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952399444647: \"6109218d-cb0b-4ac9-a231-097b6c61e52d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3832801
+        "gn:id":3832801,
+        "ovtr:id":"6109218d-cb0b-4ac9-a231-097b6c61e52d"
     },
     "wof:country":"AR",
     "wof:geomhash":"017f0e37ab1fcc1af854f5f481fc0164",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293177333,
-    "wof:lastmodified":1566587758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Bastia",
     "wof:parent_id":421171271,
     "wof:placetype":"locality",

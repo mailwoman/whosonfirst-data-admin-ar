@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.69085,-30.27525,-68.65085,-30.23525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580652401688: \"26baff43-243c-47a8-9b45-681eff662eb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3858014
+        "gn:id":3858014,
+        "ovtr:id":"26baff43-243c-47a8-9b45-681eff662eb3"
     },
     "wof:country":"AR",
     "wof:geomhash":"a9d1c5aba31ee2bb4c5c065c3448f60a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293850189,
-    "wof:lastmodified":1566587724,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Fiscal",
     "wof:parent_id":421166623,
     "wof:placetype":"locality",

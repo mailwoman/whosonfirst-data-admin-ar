@@ -27,6 +27,12 @@
     "lbl:bbox":"-56.84921,-28.74268,-56.80921,-28.70268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250427783817: \"83e5a8ee-05e0-4287-8092-509e8fa834f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3427228
+        "gn:id":3427228,
+        "ovtr:id":"83e5a8ee-05e0-4287-8092-509e8fa834f8"
     },
     "wof:country":"AR",
     "wof:geomhash":"7d7164faf88e6f8e16b870c7104f24bf",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360107029,
-    "wof:lastmodified":1566588081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurucua",
     "wof:parent_id":421189963,
     "wof:placetype":"locality",

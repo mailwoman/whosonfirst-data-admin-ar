@@ -27,6 +27,12 @@
     "lbl:bbox":"-62.50325,-32.65101,-62.46325,-32.61101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992028599989: \"a55ac1ac-a671-4b13-8768-c519a524831b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -126,7 +132,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3837016
+        "gn:id":3837016,
+        "ovtr:id":"a55ac1ac-a671-4b13-8768-c519a524831b"
     },
     "wof:country":"AR",
     "wof:geomhash":"ffd3f8039b2807e831ca357e7fc08cda",
@@ -140,7 +147,7 @@
         }
     ],
     "wof:id":1310005009,
-    "wof:lastmodified":1636502789,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Marcos",
     "wof:parent_id":421203253,
     "wof:placetype":"locality",

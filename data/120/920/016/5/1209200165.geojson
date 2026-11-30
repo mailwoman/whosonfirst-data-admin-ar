@@ -27,6 +27,12 @@
     "lbl:bbox":"-58.42465,-32.04396,-58.38465,-32.00396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570480638593: \"0485bab7-6c86-4cd4-9305-a7fe5ae002da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3435333
+        "gn:id":3435333,
+        "ovtr:id":"0485bab7-6c86-4cd4-9305-a7fe5ae002da"
     },
     "wof:country":"AR",
     "wof:geomhash":"535c7a9e6cbe539070e659c00ce90675",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209200165,
-    "wof:lastmodified":1566587879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia del Carmen",
     "wof:parent_id":85632505,
     "wof:placetype":"locality",

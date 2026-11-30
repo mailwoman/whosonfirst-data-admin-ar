@@ -27,6 +27,12 @@
     "lbl:bbox":"-60.33309,-37.00716,-60.29309,-36.96716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513902794903: \"45ff3a29-7ab3-4437-8820-3ae493b355df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3832706
+        "gn:id":3832706,
+        "ovtr:id":"45ff3a29-7ab3-4437-8820-3ae493b355df"
     },
     "wof:country":"AR",
     "wof:geomhash":"a393f4dfa72323a4574f6edb3ac05744",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209629535,
-    "wof:lastmodified":1566587836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa La Serrania",
     "wof:parent_id":85632505,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.83539,-28.69708,-66.79539,-28.65708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506591165366: \"6a12b76d-43f0-4bde-b613-69e5782e7259\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3833409
+        "gn:id":3833409,
+        "ovtr:id":"6a12b76d-43f0-4bde-b613-69e5782e7259"
     },
     "wof:country":"AR",
     "wof:geomhash":"b6fe7e0388d3772cb36018426737d973",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309983303,
-    "wof:lastmodified":1566588085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upinango",
     "wof:parent_id":1108718323,
     "wof:placetype":"locality",

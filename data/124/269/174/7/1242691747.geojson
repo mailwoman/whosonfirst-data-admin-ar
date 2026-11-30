@@ -27,6 +27,12 @@
     "lbl:bbox":"-60.33691,-33.54132,-60.29691,-33.50132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119272077394: \"4300c5ae-cb9f-48f1-99e9-fc8b3f0b903c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3856134
+        "gn:id":3856134,
+        "ovtr:id":"4300c5ae-cb9f-48f1-99e9-fc8b3f0b903c"
     },
     "wof:country":"AR",
     "wof:geomhash":"1699d21e96ec3c24d45c1f44a25f894f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242691747,
-    "wof:lastmodified":1566588408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erescano",
     "wof:parent_id":1108718103,
     "wof:placetype":"locality",

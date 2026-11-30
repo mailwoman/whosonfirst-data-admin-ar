@@ -16,6 +16,12 @@
     "lbl:bbox":"-62.48701,-34.86405,-62.44701,-34.82405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149461337552: \"b565c4e4-77fa-4e6c-a1ed-27ab6d8309b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -113,6 +119,7 @@
     "wof:concordances":{
         "gn:id":3865888,
         "gp:id":91863308,
+        "ovtr:id":"b565c4e4-77fa-4e6c-a1ed-27ab6d8309b0",
         "qs_pg:id":1047047,
         "wd:id":"Q5460915",
         "wk:page":"Florentino Ameghino"
@@ -130,7 +137,7 @@
         }
     ],
     "wof:id":890440157,
-    "wof:lastmodified":1566588348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Florentino Ameghino",
     "wof:parent_id":1108717937,
     "wof:placetype":"locality",

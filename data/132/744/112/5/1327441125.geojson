@@ -27,6 +27,12 @@
     "lbl:bbox":"-62.1993,-38.77164,-62.1593,-38.73164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236358329276: \"78909222-a962-4643-856c-330618b3be2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3854691
+        "gn:id":3854691,
+        "ovtr:id":"78909222-a962-4643-856c-330618b3be2d"
     },
     "wof:country":"AR",
     "wof:geomhash":"f50d79aea69df6c10f6125c735f00bee",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327441125,
-    "wof:lastmodified":1566587591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gruenbein",
     "wof:parent_id":1108717863,
     "wof:placetype":"locality",

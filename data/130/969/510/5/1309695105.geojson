@@ -27,6 +27,12 @@
     "lbl:bbox":"-70.95056,-39.65784,-70.91056,-39.61784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859884969630: \"4e558cad-30af-4c93-aa45-28ae880f9c92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3841121
+        "gn:id":3841121,
+        "ovtr:id":"4e558cad-30af-4c93-aa45-28ae880f9c92"
     },
     "wof:country":"AR",
     "wof:geomhash":"39e93dd56616e81ba63cc6188c43e2b1",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309695105,
-    "wof:lastmodified":1566588101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilolil",
     "wof:parent_id":1108718377,
     "wof:placetype":"locality",

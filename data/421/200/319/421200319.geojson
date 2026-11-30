@@ -14,6 +14,20 @@
     "lbl:longitude":-68.840949,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421200319 name=S\u00f4ng Mendoza language=vie privateuse=preferred: \"S\u00f4ng Mendoza is Vietnamese for the Mendoza River and Capital megye is Hungarian for Capital county, so neither names the city.\"",
+            "property":"name:vie_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421200319 name=Capital megye language=hun privateuse=variant: \"S\u00f4ng Mendoza is Vietnamese for the Mendoza River and Capital megye is Hungarian for Capital county, so neither names the city.\"",
+            "property":"name:hun_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108718353 name=Capital: \"The city of Mendoza is the Capital department of Mendoza province, and Guaymall\u00e9n is the separate department on its eastern edge.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":-32.972216,
     "mps:longitude":-68.682431,
     "mz:hierarchy_label":1,
@@ -128,9 +142,6 @@
     ],
     "name:hun_x_preferred":[
         "Mendoza"
-    ],
-    "name:hun_x_variant":[
-        "Capital megye"
     ],
     "name:hye_x_preferred":[
         "\u0544\u0565\u0576\u0564\u0578\u057d\u0561"
@@ -292,9 +303,6 @@
     "name:vep_x_preferred":[
         "Mendos"
     ],
-    "name:vie_x_preferred":[
-        "S\u00f4ng Mendoza"
-    ],
     "name:vie_x_variant":[
         "Mendoza"
     ],
@@ -432,10 +440,10 @@
     "wd:population":115041,
     "wd:wordcount":2245,
     "wof:belongsto":[
-        102191577,
         85632505,
         85668007,
-        421171949
+        102191577,
+        1108718353
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -456,16 +464,16 @@
         {
             "continent_id":102191577,
             "country_id":85632505,
-            "county_id":421171949,
+            "county_id":1108718353,
             "locality_id":421200319,
             "region_id":85668007
         }
     ],
     "wof:id":421200319,
-    "wof:lastmodified":1690850717,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Mendoza",
-    "wof:parent_id":421171949,
+    "wof:parent_id":1108718353,
     "wof:placetype":"locality",
     "wof:population":115041,
     "wof:population_rank":9,

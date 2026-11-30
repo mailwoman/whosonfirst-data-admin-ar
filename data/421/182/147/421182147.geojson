@@ -13,6 +13,12 @@
     "lbl:bbox":"-65.3665075,-23.3834525,-65.3265075,-23.3434525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100336692176: \"38515a9f-1a4c-4632-aaa0-2fae79b3eb5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":26795813,
+        "ovtr:id":"38515a9f-1a4c-4632-aaa0-2fae79b3eb5f",
         "qs_pg:id":1317599
     },
     "wof:country":"AR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":421182147,
-    "wof:lastmodified":1566588319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chucalesna",
     "wof:parent_id":421204061,
     "wof:placetype":"locality",

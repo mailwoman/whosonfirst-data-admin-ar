@@ -27,6 +27,12 @@
     "lbl:bbox":"-64.55241,-33.42255,-64.51241,-33.38255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509150273461: \"8a76c395-ed7b-473f-b4a4-b34ae18d0e73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3846095
+        "gn:id":3846095,
+        "ovtr:id":"8a76c395-ed7b-473f-b4a4-b34ae18d0e73"
     },
     "wof:country":"AR",
     "wof:geomhash":"592c518fad6dba9c238770d1bd972289",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276155105,
-    "wof:lastmodified":1566587813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Jagueeles",
     "wof:parent_id":421185481,
     "wof:placetype":"locality",

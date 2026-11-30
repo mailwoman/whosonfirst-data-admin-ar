@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.12121,-27.51422,-67.08121,-27.47422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196558024142: \"735fe2eb-6fbe-4b5a-8165-034e502a19fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3860377
+        "gn:id":3860377,
+        "ovtr:id":"735fe2eb-6fbe-4b5a-8165-034e502a19fb"
     },
     "wof:country":"AR",
     "wof:geomhash":"92f9fdab5c36a201edd614fee4e0ef9f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242979675,
-    "wof:lastmodified":1566588440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Condorhuasi",
     "wof:parent_id":421204045,
     "wof:placetype":"locality",
